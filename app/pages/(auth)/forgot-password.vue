@@ -11,7 +11,7 @@ definePageMeta({
         <div class="h-6 w-6 flex items-center justify-center rounded-md bg-primary text-primary-foreground">
           <Icon name="i-lucide-gallery-vertical-end" class-name="size-4" />
         </div>
-        Acme Inc.
+        Bikroyon
       </NuxtLink>
       <Card>
         <CardHeader class="text-center">

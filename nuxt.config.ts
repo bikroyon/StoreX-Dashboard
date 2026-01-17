@@ -1,46 +1,46 @@
-import tailwindcss from '@tailwindcss/vite'
+import tailwindcss from "@tailwindcss/vite";
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   devtools: { enabled: true },
 
-  css: ['~/assets/css/tailwind.css'],
+  css: ["~/assets/css/tailwind.css"],
   vite: {
-    plugins: [
-      tailwindcss(),
-    ],
+    plugins: [tailwindcss()],
   },
 
   components: [
     {
-      path: '~/components',
-      extensions: ['.vue'],
+      path: "~/components",
+      extensions: [".vue"],
     },
   ],
 
   modules: [
-    'shadcn-nuxt',
-    '@vueuse/nuxt',
-    '@nuxt/eslint',
-    '@nuxt/icon',
-    '@pinia/nuxt',
-    '@nuxtjs/color-mode',
-    '@nuxt/fonts',
+    "shadcn-nuxt",
+    "@vueuse/nuxt",
+    "@nuxt/eslint",
+    "@nuxt/icon",
+    "@pinia/nuxt",
+    "@nuxtjs/color-mode",
+    "@nuxt/fonts",
+    '@nuxt/ui',
+    'pinia-plugin-persistedstate/nuxt',
   ],
 
   shadcn: {
     /**
      * Prefix for all the imported component
      */
-    prefix: '',
+    prefix: "",
     /**
      * Directory that the component lives in.
      * @default "~/components/ui"
      */
-    componentDir: '~/components/ui',
+    componentDir: "~/components/ui",
   },
 
   colorMode: {
-    classSuffix: '',
+    classSuffix: "",
   },
 
   eslint: {
@@ -56,15 +56,20 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
-    '/components': { redirect: '/components/accordion' },
-    '/settings': { redirect: '/settings/profile' },
+    "/components": { redirect: "/components/accordion" },
+    "/settings": { redirect: "/settings/profile" },
   },
 
   imports: {
-    dirs: [
-      './lib',
-    ],
+    dirs: ["./lib"],
   },
 
-  compatibilityDate: '2024-12-14',
-})
+  runtimeConfig: {
+    // Public (client + server)
+    public: {
+      apiBase: "http://localhost:8000/api/v1",
+    },
+  },
+
+  compatibilityDate: "2024-12-14",
+});

@@ -24,6 +24,7 @@ function onSubmit(event: Event) {
 
 <template>
   <form class="grid gap-6" @submit="onSubmit">
+    <!--
     <div class="flex flex-col gap-4">
       <Button variant="outline" class="w-full gap-2">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="size-4">
@@ -44,7 +45,7 @@ function onSubmit(event: Event) {
         Login with Google
       </Button>
     </div>
-    <Separator label="Or continue with" />
+    <Separator label="Or continue with" />-->
     <div class="grid gap-2">
       <Label for="email">
         Email
@@ -79,12 +80,13 @@ function onSubmit(event: Event) {
       Login
     </Button>
   </form>
+  <!--
   <div class="mt-4 text-center text-sm text-muted-foreground">
     Don't have an account?
     <NuxtLink to="/register" class="underline">
       Sign up
     </NuxtLink>
-  </div>
+  </div>-->
 </template>
 
 <style scoped>
